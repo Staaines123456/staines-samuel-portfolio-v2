@@ -247,7 +247,7 @@ h1,h2{letter-spacing:-.035em;line-height:1.02}.hero h1{font-size:clamp(66px,9.4v
 
 
 </div>
-<div class="credit"><div><strong>ALLEN Online</strong><div><a href="https://www.youtube.com/@thethirdidiot" target="_blank" rel="noopener">The Third Idiot ↗</a> · <a href="https://nelsonpremdossportfolio.vercel.app/" target="_blank" rel="noopener">Nelson Premdoss’s portfolio ↗</a></div></div><span class="mono">2 videos</span></div></div></section>
+<div class="credit"><div><strong>ALLEN Online</strong><div><a href="https://www.youtube.com/@thethirdidiot" target="_blank" rel="noopener">The Third Idiot ↗</a></div></div><span class="mono">2 videos</span></div></div></section>
 <section class="wrap" id="craft"><div class="mono"><b>10</b> &nbsp; / &nbsp; Services</div><h2>What I do</h2><div class="grid">
 <article><span class="num">01 / Editorial</span><h3>Long-form editing</h3><p>I build a clear sequence around the presenter’s argument. In ACKO’s hospital bill breakdown, the central question is why a covered patient still pays out of pocket.</p></article>
 <article><span class="num">02 / Social</span><h3>Short-form video</h3><p>I cut for the phone screen. A car reveal, a question about money or an unexpected product name gives each reel a starting point.</p></article>
@@ -319,11 +319,7 @@ document.querySelectorAll('.featured>a,a.channel-video,#reels article,#claude .c
  const t=times[id]||({4:'1:14',5:'1:29',7:'1:38',14:'1:37',15:'2:56',16:'1:22',17:'0:35'})[i];
  if(t)a.querySelector('.pic').insertAdjacentHTML('beforeend','<span class="runtime">'+t+'</span>');
  const box=document.createElement('div');box.className='vfields';
- if(ref){
- const credit=document.createElement('small');
- credit.textContent='Editing and motion graphics also credited to Nelson Premdoss';
- title.after(credit);
- }
+
  const fields={'My role':ref||related?'':personal||reel?'':a.closest('#claude')?'Motion graphics':'Video editing','Tools':a.closest('#claude')?'Claude':'','Turnaround':'','Results':''};
  for(const [label,initial] of Object.entries(fields)){
  const k=key+' | '+label,v=values[k]??initial;
